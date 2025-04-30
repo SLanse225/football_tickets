@@ -1,0 +1,6 @@
+Rails/I18nLocaleTexts:
+  Exclude:
+    - "app/controllers/matches_controller.rb"
+    - "app/controllers/teams_controller.rb"
+    - "app/controllers/tickets_controller.rb"
+    - "app/controllers/users_controller.rb"

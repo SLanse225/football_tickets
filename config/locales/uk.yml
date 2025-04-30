@@ -1,0 +1,26 @@
+uk:
+  language: "Мова"
+  matches:
+    index:
+      title: "Матчі"
+      header:
+        home: "Домашня команда"
+        away: "Гостьова команда"
+        date: "Дата"
+        stadium: "Стадіон"
+        actions: "Дії"
+      new_match: "Новий матч"
+  teams:
+    index:
+      title: "Команди"
+  actions:
+    show: "Показати"
+    edit: "Редагувати"
+    destroy: "Видалити"
+    confirm: "Ви впевнені?"
+  date:
+    formats:
+      short: "%d.%m.%Y"
+  time:
+    formats:
+      short: "%d.%m.%Y %H:%M"

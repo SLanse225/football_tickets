@@ -1,0 +1,26 @@
+en:
+  language: "Language"
+  matches:
+    index:
+      title: "Matches"
+      header:
+        home: "Home Team"
+        away: "Away Team"
+        date: "Date"
+        stadium: "Stadium"
+        actions: "Actions"
+      new_match: "New Match"
+  teams:
+    index:
+      title: "Teams"
+  actions:
+    show: "Show"
+    edit: "Edit"
+    destroy: "Destroy"
+    confirm: "Are you sure?"
+  date:
+    formats:
+      short: "%Y-%m-%d"
+  time:
+    formats:
+      short: "%Y-%m-%d %H:%M"
